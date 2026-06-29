@@ -1,0 +1,14 @@
+{
+  "name": "ra-fsp-training-server",
+  "version": "1.0.0",
+  "description": "Backend server for RA FSP Training 101 course",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.18.3"
+  }
+}

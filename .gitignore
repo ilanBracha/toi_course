@@ -1,0 +1,15 @@
+# Dependencies — reinstall with `npm install`
+node_modules/
+
+# Sensitive: real user accounts, emails, and bcrypt password hashes
+backend/ra_fsp_db.json
+backend/backup/
+
+# Large media — exceeds GitHub's 100 MB per-file limit (use Git LFS or host elsewhere)
+media/*.mp4
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log
+.env
